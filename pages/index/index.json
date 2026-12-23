@@ -1,0 +1,11 @@
+{
+  "usingComponents": {
+    "skeleton": "/subpackages/common/components/skeleton/index"
+  },
+  "componentPlaceholder": {
+    "skeleton": "view"
+  },
+  "navigationBarTitleText": "",
+  "navigationBarBackgroundColor": "#FDFBF7",
+  "navigationBarTextStyle": "black"
+}

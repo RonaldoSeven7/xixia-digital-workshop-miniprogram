@@ -1,0 +1,252 @@
+/* ... existing styles ... */
+.symbol-img-radius {
+  border-radius: 12rpx;
+  overflow: hidden;
+}
+
+.creation-page {
+  background: #f6f7fb;
+  min-height: 100vh;
+  padding: 24rpx;
+  box-sizing: border-box;
+}
+
+.layout {
+  display: flex;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  /* gap: 24rpx; */
+}
+
+.layout > .sidebar {
+  margin-right: 24rpx;
+}
+
+.sidebar {
+  width: 320rpx;
+  background: #ffffff;
+  border-radius: 16rpx;
+  box-shadow: 0 8rpx 24rpx rgba(0, 0, 0, 0.05);
+  padding: 16rpx;
+  box-sizing: border-box;
+  display: flex;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  flex-direction: column;
+}
+
+.workspace {
+  flex: 1;
+  background: #ffffff;
+  border-radius: 16rpx;
+  box-shadow: 0 8rpx 24rpx rgba(0, 0, 0, 0.05);
+  padding: 16rpx;
+  box-sizing: border-box;
+}
+
+.section-title {
+  font-size: 32rpx;
+  font-weight: 600;
+  margin-bottom: 16rpx;
+}
+
+.search {
+  width: 100%;
+  background: #f2f3f5;
+  border-radius: 12rpx;
+  padding: 12rpx;
+  box-sizing: border-box;
+  margin-bottom: 12rpx;
+}
+
+.category {
+  display: flex;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  /* gap: 8rpx; */
+  margin-bottom: 12rpx;
+  max-height: 160rpx;
+}
+
+.category > view:not(:last-child) {
+  margin-right: 8rpx;
+}
+
+.category-item {
+  padding: 12rpx;
+  margin-bottom: 8rpx;
+  border-radius: 12rpx;
+  background: #f7f7f7;
+  color: #333;
+}
+
+.category-item.active {
+  background: #d4a373;
+  color: #fff;
+}
+
+.symbols {
+  flex: 1;
+  max-height: 800rpx;
+}
+
+.symbol-card {
+  display: flex;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  align-items: center;
+  /* gap: 12rpx; */
+  padding: 12rpx;
+  background: #fafafa;
+  border-radius: 12rpx;
+  margin-bottom: 12rpx;
+}
+
+.symbol-card > view:not(:last-child) {
+  margin-right: 12rpx;
+}
+
+.symbol-cover {
+    width: 64rpx;
+    height: 64rpx;
+}
+
+/* 
+.symbol-cover image {
+  width: 64rpx;
+  height: 64rpx;
+  border-radius: 12rpx;
+  background: #e5e7eb;
+} 
+*/
+
+.symbol-info {
+  flex: 1;
+}
+
+.symbol-name {
+  font-size: 28rpx;
+  font-weight: 600;
+}
+
+.symbol-meta {
+  font-size: 22rpx;
+  color: #666;
+}
+
+.symbol-check {
+  margin-left: 8rpx;
+}
+
+.preview-card {
+  position: relative;
+  display: flex;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  align-items: center;
+  justify-content: center;
+  background: #f8fafc;
+  border-radius: 16rpx;
+  padding: 16rpx;
+  margin-bottom: 16rpx;
+  box-sizing: border-box;
+}
+
+.preview-canvas {
+  border-radius: 12rpx;
+  background: #000;
+}
+
+.overlay {
+  position: absolute;
+  inset: 16rpx;
+  background: rgba(0, 0, 0, 0.55);
+  border-radius: 12rpx;
+  display: flex;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  /* gap: 12rpx; */
+  color: #fff;
+}
+
+.overlay > view:not(:last-child) {
+  margin-bottom: 12rpx;
+}
+
+.spinner {
+  width: 48rpx;
+  height: 48rpx;
+  border: 6rpx solid #fff;
+  border-top-color: transparent;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.overlay-text {
+  font-size: 26rpx;
+}
+
+.controls {
+  display: flex;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  flex-direction: column;
+  /* gap: 16rpx; */
+}
+
+.controls > view:not(:last-child) {
+  margin-bottom: 16rpx;
+}
+
+.control-row {
+  background: #f8fafc;
+  border-radius: 12rpx;
+  padding: 12rpx;
+}
+
+.label {
+  font-size: 26rpx;
+  font-weight: 600;
+  margin-bottom: 8rpx;
+}
+
+.picker-value {
+  padding: 10rpx 12rpx;
+  border-radius: 10rpx;
+  background: #fff;
+  border: 1px solid #e5e7eb;
+}
+
+.toolbar {
+  display: flex;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  /* gap: 12rpx; */
+}
+
+.toolbar > button:not(:last-child) {
+  margin-right: 12rpx;
+}
+
+@media screen and (max-width: 768px) {
+  .layout {
+    flex-direction: column;
+  }
+  .layout > .sidebar {
+      margin-right: 0;
+      margin-bottom: 24rpx;
+  }
+  .sidebar {
+    width: auto;
+    flex: none;
+  }
+}

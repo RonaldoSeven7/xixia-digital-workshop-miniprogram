@@ -1,0 +1,47 @@
+@import "styles/util.wxss";
+
+page {
+  /* 安全区域适配 */
+  --safe-area-top: env(safe-area-inset-top);
+  --safe-area-bottom: env(safe-area-inset-bottom);
+  
+  /* 西夏文旅主题色系 */
+  /* 神秘蓝 - 象征西夏王朝的庄重与神秘 */
+  --primary-color: #1B3C73; 
+  /* 大漠金 - 象征贺兰山下的黄沙与辉煌 */
+  --accent-color: #D4A373;
+  /* 砖瓦灰 - 象征西夏王陵的历史沉淀 */
+  --secondary-color: #4A5568;
+  
+  /* 背景色 - 羊皮纸质感 */
+  --bg-color: #F7F5F0;
+  --card-bg: #FFFFFF;
+  
+  /* 文字颜色 */
+  --text-main: #2D3748;
+  --text-secondary: #718096;
+  --text-light: #A0AEC0;
+}
+
+/* 按钮交互效果 */
+.btn-hover {
+  transform: scale(0.98);
+  opacity: 0.9;
+  transition: all 0.2s ease;
+}
+
+/* 通用动画 */
+.fade-in {
+  animation: fadeIn 0.3s ease-in-out forwards;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+/* 底部安全区域占位 */
+.safe-area-bottom {
+  padding-bottom: constant(safe-area-inset-bottom); /* 兼容 iOS < 11.2 */
+  padding-bottom: env(safe-area-inset-bottom); /* 兼容 iOS >= 11.2 */
+}

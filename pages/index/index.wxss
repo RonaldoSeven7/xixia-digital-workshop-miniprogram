@@ -1,0 +1,180 @@
+/* 首页样式重构 - 西夏文旅风格 */
+page {
+  background-color: var(--bg-color);
+}
+
+.header {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 24rpx;
+}
+
+.logo-container {
+  display: flex;
+  align-items: center;
+  margin-bottom: 20rpx;
+}
+
+.logo-text {
+  font-size: 48rpx;
+  color: var(--primary-color);
+  font-weight: 800;
+  letter-spacing: 2rpx;
+  font-family: serif; /* 尝试使用衬线体增加文化感 */
+}
+
+.logo-tag {
+  background-color: var(--accent-color);
+  color: #fff;
+  font-size: 20rpx;
+  padding: 4rpx 12rpx;
+  border-radius: 20rpx;
+  margin-left: 16rpx;
+  font-weight: bold;
+}
+
+.search-bar {
+  width: 100%;
+  background: #FFFFFF;
+  border: 1px solid #E2E8F0;
+  border-radius: 16rpx;
+  padding: 16rpx 24rpx;
+  display: flex;
+  align-items: center;
+  box-sizing: border-box;
+}
+
+.search-input {
+  flex: 1;
+  font-size: 28rpx;
+  color: var(--text-main);
+}
+
+.placeholder {
+  color: var(--text-light);
+}
+
+/* Hero Banner */
+.hero-banner {
+  width: 100%;
+  height: 360rpx;
+  background-color: var(--secondary-color);
+  border-radius: 24rpx;
+  margin-bottom: 32rpx;
+  overflow: hidden;
+  position: relative;
+  box-shadow: 0 12rpx 32rpx rgba(27, 60, 115, 0.15);
+}
+
+.hero-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: brightness(0.7); /* 压暗背景以突出文字 */
+}
+
+.hero-overlay {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  padding: 32rpx;
+  box-sizing: border-box;
+  background: linear-gradient(to top, rgba(0,0,0,0.8), transparent);
+}
+
+.hero-title {
+  font-size: 40rpx;
+  font-weight: bold;
+  color: #FFFFFF;
+  margin-bottom: 8rpx;
+}
+
+.hero-subtitle {
+  font-size: 24rpx;
+  color: rgba(255,255,255,0.9);
+  margin-bottom: 20rpx;
+}
+
+.hero-btn {
+  display: inline-block;
+  background-color: var(--accent-color);
+  color: #fff;
+  font-size: 24rpx;
+  font-weight: bold;
+  padding: 10rpx 24rpx;
+  border-radius: 30rpx;
+}
+
+/* Grid Layout */
+.grid-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+
+.grid-column {
+  width: 48%;
+  display: flex;
+  flex-direction: column;
+}
+
+.card {
+  background-color: var(--card-bg);
+  border-radius: 24rpx;
+  padding: 32rpx;
+  margin-bottom: 24rpx;
+  box-shadow: 0 4rpx 16rpx rgba(0, 0, 0, 0.04);
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  border: 1px solid rgba(0,0,0,0.02);
+}
+
+.card-primary {
+  background: linear-gradient(135deg, #fff 0%, #f0f7ff 100%);
+  border: 1px solid rgba(27, 60, 115, 0.1);
+}
+
+.card-icon-wrapper {
+  width: 80rpx;
+  height: 80rpx;
+  border-radius: 20rpx;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 20rpx;
+}
+
+.emoji-icon {
+  font-size: 40rpx;
+}
+
+.bg-blue-light { background-color: rgba(27, 60, 115, 0.1); }
+.bg-gold-light { background-color: rgba(212, 163, 115, 0.15); }
+.bg-purple-light { background-color: rgba(128, 90, 213, 0.1); }
+.bg-green-light { background-color: rgba(72, 187, 120, 0.1); }
+
+.card-title {
+  font-size: 30rpx;
+  font-weight: bold;
+  color: var(--primary-color);
+  margin-bottom: 8rpx;
+}
+
+.card-subtitle {
+  font-size: 22rpx;
+  color: var(--text-secondary);
+  line-height: 1.4;
+  margin-bottom: 12rpx;
+}
+
+.card-tag {
+  align-self: flex-start;
+  font-size: 18rpx;
+  color: var(--accent-color);
+  border: 1px solid var(--accent-color);
+  padding: 2rpx 8rpx;
+  border-radius: 8rpx;
+}

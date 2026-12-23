@@ -1,0 +1,9 @@
+<view class="page bg-surface p-24">
+  <view class="card shadow rounded p-24">
+    <view class="text-base text-bold">3D 模型浏览</view>
+    <view class="text-sm text-muted mt-8">
+      LOD: {{three.lodLevel}} · FPS: {{three.fps}}
+    </view>
+    <canvas type="webgl" style="width: 100%; height: 400rpx; background:#000;" />
+  </view>
+</view>

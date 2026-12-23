@@ -1,0 +1,116 @@
+<wxs module="utils">
+  module.exports.includes = function (arr, id) {
+    if (!arr) return false;
+    for (var i = 0; i < arr.length; i++) {
+      if (arr[i].id === id) return true;
+    }
+    return false;
+  }
+  module.exports.round = function (num) {
+    return Math.round(num);
+  }
+</wxs>
+
+<view class="creation-page">
+  <view class="layout">
+    <!-- 左侧元素选择器 -->
+    <view class="sidebar">
+      <view class="section-title">西夏符号</view>
+      <input
+        class="search"
+        placeholder="搜索符号/纹样"
+        bindinput="handleSearch"
+        value="{{search}}"
+      />
+      <scroll-view scroll-y="true" class="category">
+        <block wx:for="{{categories}}" wx:key="*this">
+          <view
+            class="category-item {{item === activeCategory ? 'active' : ''}}"
+            data-category="{{item}}"
+            bindtap="handleCategoryChange"
+          >
+            {{item}}
+          </view>
+        </block>
+      </scroll-view>
+
+      <scroll-view scroll-y="true" class="symbols">
+        <block wx:for="{{filteredSymbols}}" wx:key="id">
+          <view
+            class="symbol-card"
+            data-id="{{item.id}}"
+            bindtap="toggleSymbol"
+          >
+            <view class="symbol-cover">
+              <fade-image 
+                src="{{item.cover}}" 
+                width="64rpx" 
+                height="64rpx" 
+                mode="aspectFill"
+                custom-class="symbol-img-radius"
+              />
+            </view>
+            <view class="symbol-info">
+              <view class="symbol-name">{{item.name}}</view>
+              <view class="symbol-meta">{{item.category}}</view>
+            </view>
+            <checkbox
+              class="symbol-check"
+              checked="{{utils.includes(selectedSymbols, item.id)}}"
+              disabled="true"
+            />
+          </view>
+        </block>
+      </scroll-view>
+    </view>
+
+    <!-- 右侧画布区 -->
+    <view class="workspace">
+      <view class="section-title">画布预览</view>
+      <view class="preview-card">
+        <canvas
+          canvas-id="previewCanvas"
+          class="preview-canvas"
+          style="width: {{canvasWidth}}px; height: {{canvasHeight}}px"
+        ></canvas>
+        <view wx:if="{{isGenerating}}" class="overlay">
+          <view class="spinner"></view>
+          <view class="overlay-text">{{loadingText}}</view>
+          <progress percent="{{progress}}" stroke-width="6" active />
+        </view>
+      </view>
+
+      <view class="controls">
+        <view class="control-row">
+          <view class="label">风格预设</view>
+          <picker
+            mode="selector"
+            range="{{stylePresets}}"
+            range-key="name"
+            bindchange="changeStyle"
+          >
+            <view class="picker-value">
+              {{selectedStyleName}} · {{selectedStyleDesc}}
+            </view>
+          </picker>
+        </view>
+        <view class="control-row">
+          <view class="label">风格强度 {{utils.round(styleStrength * 100)}}%</view>
+          <slider
+            value="{{styleStrength * 100}}"
+            bindchange="changeStrength"
+            show-value
+          />
+        </view>
+        <view class="control-row">
+          <view class="label">工具栏</view>
+          <view class="toolbar">
+            <button size="mini" bindtap="generateImage" type="primary">生成</button>
+            <button size="mini" bindtap="applyFilter">滤镜</button>
+            <button size="mini" bindtap="exportPoster" type="default">导出</button>
+          </view>
+        </view>
+      </view>
+    </view>
+  </view>
+</view>

@@ -1,0 +1,76 @@
+<view class="page bg-surface p-24" style="padding-bottom: calc(24rpx + var(--safe-area-bottom)); padding-top: calc(24rpx + var(--safe-area-top));">
+  
+  <!-- Header -->
+  <view class="header">
+    <view class="logo-container">
+      <text class="logo-text">智绘西夏</text>
+      <view class="logo-tag">AI文创</view>
+    </view>
+    <!-- 搜索栏保持不变，用于检索图库 -->
+    <view class="search-bar">
+      <icon type="search" size="14" color="#A0AEC0" class="mr-16"/>
+      <input class="search-input" placeholder="输入西夏元素，如：党项文字、妙音鸟..." placeholder-class="placeholder" disabled />
+    </view>
+  </view>
+
+  <skeleton loading="{{loading}}" rows="{{[{width: '100%', height: '360rpx'}, {width: '48%', height: '240rpx'}, {width: '48%', height: '240rpx'}]}}">
+    
+    <!-- Hero Banner: 展示AI生成的精美西夏文创图 -->
+    <view class="hero-banner" bindtap="handleNavTap" data-path="/subpackages/aigc/pages/editor/index">
+      <image class="hero-image" src="https://images.unsplash.com/photo-1605628746282-326e7a2b0e6e?q=80&w=1000&auto=format&fit=crop" mode="aspectFill" />
+      <view class="hero-overlay">
+        <view class="hero-title">AI 重现西夏王朝</view>
+        <view class="hero-subtitle">基于 Gemini & 即梦双引擎生成</view>
+        <view class="hero-btn">立即创作</view>
+      </view>
+    </view>
+
+    <!-- 功能卡片网格 -->
+    <view class="grid-container">
+      <!-- 核心创作区 -->
+      <view class="grid-column">
+        <!-- 文生图 -->
+        <view class="card card-primary" hover-class="btn-hover" bindtap="handleNavTap" data-path="/subpackages/aigc/pages/editor/index?mode=text">
+          <view class="card-icon-wrapper bg-blue-light">
+            <text class="emoji-icon">✨</text>
+          </view>
+          <view class="card-title">灵感绘图</view>
+          <view class="card-subtitle">文字描述生成西夏艺术</view>
+          <view class="card-tag">Gemini驱动</view>
+        </view>
+
+        <!-- 3D博物馆 -->
+        <view class="card" hover-class="btn-hover" bindtap="handleNavTap" data-path="/subpackages/three/pages/museum/index">
+          <view class="card-icon-wrapper bg-gold-light">
+            <text class="emoji-icon">🏺</text>
+          </view>
+          <view class="card-title">数字珍宝馆</view>
+          <view class="card-subtitle">3D 沉浸式观展</view>
+        </view>
+      </view>
+
+      <!-- 探索互动区 -->
+      <view class="grid-column">
+        <!-- 图生图/线稿上色 -->
+        <view class="card" hover-class="btn-hover" bindtap="handleNavTap" data-path="/subpackages/aigc/pages/editor/index?mode=image">
+          <view class="card-icon-wrapper bg-purple-light">
+            <text class="emoji-icon">🎨</text>
+          </view>
+          <view class="card-title">线稿上色</view>
+          <view class="card-subtitle">手绘草图变文创大片</view>
+          <view class="card-tag">即梦AI</view>
+        </view>
+
+        <!-- 文创图库 -->
+        <view class="card" hover-class="btn-hover" bindtap="handleNavTap" data-path="/subpackages/aigc/pages/gallery/index">
+          <view class="card-icon-wrapper bg-green-light">
+            <text class="emoji-icon">🖼️</text>
+          </view>
+          <view class="card-title">文创图库</view>
+          <view class="card-subtitle">探索社区优秀作品</view>
+        </view>
+      </view>
+    </view>
+
+  </skeleton>
+</view>

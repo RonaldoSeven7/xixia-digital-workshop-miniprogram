@@ -1,0 +1,7 @@
+page {
+  background-color: #f6f7fb;
+}
+
+.card {
+  background-color: #ffffff;
+}

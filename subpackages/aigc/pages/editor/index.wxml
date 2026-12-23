@@ -1,0 +1,58 @@
+<view class="page bg-surface p-24">
+  <view class="card shadow rounded p-24">
+    <view class="text-base text-bold">西夏文创工坊</view>
+    <textarea
+      class="textarea mt-16"
+      value="{{prompt}}"
+      placeholder="描述你想要生成的西夏风格画面..."
+      bindinput="onPromptChange"
+      style="height: 160rpx;"
+    />
+
+    <view class="text-base text-bold mt-24">AI 模型</view>
+    <picker mode="selector" range="{{['stable-diffusion-xl','sd-turbo']}}" bindchange="noop">
+      <view class="picker mt-16">{{model}}</view>
+    </picker>
+
+    <button class="mt-24 primary {{isGenerating ? 'disabled' : ''}}" bindtap="handleGenerate" loading="{{isGenerating}}">
+      {{isGenerating ? 'AI 绘制中...' : '开始生成'}}
+    </button>
+  </view>
+
+  <view class="card shadow rounded p-24 mt-24">
+    <view class="text-base text-bold mb-16">创作记录</view>
+    
+    <block wx:if="{{tasks.length === 0}}">
+        <view class="empty-state text-center p-48 text-muted">
+            暂无创作记录，快去生成第一张吧
+        </view>
+    </block>
+
+    <block wx:for="{{tasks}}" wx:key="id">
+      <view class="task mt-24 rounded p-16 border" style="background: #F9FAFB;">
+        <view class="flex justify-between items-center mb-16">
+            <view class="text-sm text-bold truncate flex-1">{{item.prompt}}</view>
+            <view class="text-xs {{item.status === 'success' ? 'text-green' : item.status === 'failed' ? 'text-red' : 'text-blue'}} ml-16">
+                {{item.status === 'success' ? '完成' : item.status === 'running' ? '生成中' : item.status === 'failed' ? '失败' : '等待中'}}
+            </view>
+        </view>
+        
+        <!-- 图片展示区 -->
+        <view wx:if="{{item.imageUrl}}" class="image-wrapper mt-16 relative" bindtap="previewImage" data-url="{{item.imageUrl}}">
+            <image src="{{item.imageUrl}}" mode="aspectFill" class="rounded w-full h-300" style="height: 360rpx; width: 100%;" />
+            <view class="tag absolute bottom-16 right-16 bg-white text-xs px-8 py-4 rounded shadow opacity-90">
+                {{item.provider === 'gemini' ? 'Gemini' : '即梦'}}
+            </view>
+        </view>
+        
+        <view wx:if="{{item.error}}" class="text-xs text-red mt-8">
+            错误: {{item.error}}
+        </view>
+
+        <view class="text-xs text-muted mt-8">
+          {{item.model}} · {{item.id}}
+        </view>
+      </view>
+    </block>
+  </view>
+</view>

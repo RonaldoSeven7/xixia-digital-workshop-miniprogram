@@ -1,0 +1,94 @@
+/* 布局 */
+.flex {
+  display: flex;
+  display: -webkit-box;
+  display: -ms-flexbox;
+}
+.flex-col {
+  flex-direction: column;
+}
+.flex-1 {
+  flex: 1;
+}
+.items-center {
+  align-items: center;
+}
+.justify-between {
+  justify-content: space-between;
+}
+.justify-center {
+  justify-content: center;
+}
+
+/* 定位 */
+.relative {
+  position: relative;
+}
+.absolute {
+  position: absolute;
+}
+.bottom-16 {
+  bottom: 16rpx;
+}
+.right-16 {
+  right: 16rpx;
+}
+
+/* 尺寸 */
+.w-full {
+  width: 100%;
+}
+
+/* 间距 */
+.p-4 { padding: 4rpx; }
+.p-8 { padding: 8rpx; }
+.p-16 { padding: 16rpx; }
+.p-24 { padding: 24rpx; }
+.p-48 { padding: 48rpx; }
+
+.px-8 { padding-left: 8rpx; padding-right: 8rpx; }
+.py-4 { padding-top: 4rpx; padding-bottom: 4rpx; }
+
+.mt-8 { margin-top: 8rpx; }
+.mt-16 { margin-top: 16rpx; }
+.mt-24 { margin-top: 24rpx; }
+.mb-16 { margin-bottom: 16rpx; }
+.ml-16 { margin-left: 16rpx; }
+
+/* 文字 */
+.text-xs { font-size: 20rpx; }
+.text-sm { font-size: 24rpx; }
+.text-base { font-size: 28rpx; }
+.text-lg { font-size: 32rpx; }
+.text-xl { font-size: 36rpx; }
+
+.text-bold { font-weight: 600; }
+.text-center { text-align: center; }
+
+.text-muted { color: #999; }
+.text-white { color: #fff; }
+.text-green { color: #5FA35B; }
+.text-red { color: #E53E3E; }
+.text-blue { color: #3182CE; }
+
+.truncate {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* 颜色 & 装饰 */
+.bg-white { background-color: #fff; }
+.bg-surface { background-color: #f6f7fb; }
+.bg-primary { background-color: #1B3C73; }
+
+.rounded { border-radius: 12rpx; }
+.shadow { box-shadow: 0 8rpx 24rpx rgba(0, 0, 0, 0.06); }
+.border { border: 1px solid #E2E8F0; }
+.opacity-90 { opacity: 0.9; }
+
+/* 按钮状态 */
+.disabled {
+  opacity: 0.6;
+  pointer-events: none;
+}

@@ -1,0 +1,18 @@
+.card {
+  background-color: #ffffff;
+}
+
+.avatar {
+  width: 96rpx;
+  height: 96rpx;
+  border-radius: 50%;
+  overflow: hidden; /* Ensure border-radius clips the image */
+}
+
+.ml-16 {
+  margin-left: 16rpx;
+}
+
+.first-item:first-child {
+  margin-top: 0;
+}

@@ -1,0 +1,12 @@
+{
+  "navigationBarTitleText": "AIGC 结果",
+  "enablePullDownRefresh": true,
+  "usingComponents": {
+    "skeleton": "/subpackages/common/components/skeleton/index",
+    "fade-image": "/components/fade-image/index"
+  },
+  "componentPlaceholder": {
+    "skeleton": "view",
+    "fade-image": "view"
+  }
+}

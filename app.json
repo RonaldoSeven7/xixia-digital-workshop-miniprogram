@@ -1,0 +1,70 @@
+{
+  "pages": [
+    "pages/index/index",
+    "pages/creation/index",
+    "pages/my/my"
+  ],
+  "window": {
+    "navigationBarTitleText": "西夏文化数字工坊",
+    "navigationBarBackgroundColor": "#ffffff",
+    "navigationBarTextStyle": "black",
+    "enablePullDownRefresh": true,
+    "backgroundColor": "#f6f7fb",
+    "backgroundTextStyle": "dark"
+  },
+  "tabBar": {
+    "color": "#999999",
+    "selectedColor": "#1e40af",
+    "backgroundColor": "#ffffff",
+    "borderStyle": "black",
+    "position": "bottom",
+    "list": [
+      {
+        "pagePath": "pages/index/index",
+        "text": "首页",
+        "iconPath": "pages/images/home.png",
+        "selectedIconPath": "pages/images/home_select.png"
+      },
+      {
+        "pagePath": "pages/my/my",
+        "text": "我的",
+        "iconPath": "pages/images/my.png",
+        "selectedIconPath": "pages/images/my_select.png"
+      }
+    ]
+  },
+  "subpackages": [
+    {
+      "root": "subpackages/aigc",
+      "name": "aigc",
+      "pages": [
+        "pages/editor/index",
+        "pages/gallery/index"
+      ]
+    },
+    {
+      "root": "subpackages/three",
+      "name": "three",
+      "pages": [
+        "pages/viewer/index",
+        "pages/scene/index",
+        "pages/museum/index"
+      ]
+    },
+    {
+      "root": "subpackages/common",
+      "name": "common",
+      "pages": []
+    }
+  ],
+  "preloadRule": {
+    "pages/index/index": {
+      "network": "wifi",
+      "packages": [
+        "aigc",
+        "three"
+      ]
+    }
+  },
+  "style": "v2"
+}

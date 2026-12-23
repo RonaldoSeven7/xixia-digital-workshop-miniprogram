@@ -1,0 +1,24 @@
+<view class="page bg-surface p-24" style="padding-bottom: calc(24rpx + var(--safe-area-bottom));">
+  <skeleton loading="{{loading}}" rows="{{[{width: '100%'}, {width: '100%'}, {width: '100%'}]}}">
+    <view class="text-base text-bold">生成记录</view>
+    <block wx:for="{{tasks}}" wx:key="id">
+      <view class="card shadow rounded p-24 mt-16" hover-class="btn-hover">
+        <view class="text-base text-bold ellipsis">{{item.prompt}}</view>
+        <view class="text-sm text-muted mt-8">
+          {{item.model}} · {{item.status}}
+        </view>
+        <view wx:if="{{item.imageUrl}}" class="mt-16">
+          <fade-image
+            class="preview"
+            custom-class="preview-image"
+            src="{{item.imageUrl}}"
+            mode="aspectFill"
+            width="100%"
+            height="300rpx"
+            lazy-load="true"
+          />
+        </view>
+      </view>
+    </block>
+  </skeleton>
+</view>

@@ -1,0 +1,73 @@
+.skeleton-container {
+  position: relative;
+  width: 100%;
+}
+
+.skeleton-content {
+  display: flex;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  flex-direction: column;
+  /* gap: 24rpx; replaced with margin */
+  width: 100%;
+  transition: opacity 0.3s ease-out;
+}
+
+.skeleton-content > .skeleton-row:not(:last-child) {
+  margin-bottom: 24rpx;
+}
+
+.skeleton-content.fade-out {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 10;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.row {
+  height: 32rpx;
+  background: linear-gradient(90deg, #f2f3f5 25%, #e5e7eb 50%, #f2f3f5 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.5s infinite linear;
+  border-radius: 8rpx;
+}
+
+.avatar {
+  width: 96rpx;
+  height: 96rpx;
+  border-radius: 50%;
+  background: linear-gradient(90deg, #f2f3f5 25%, #e5e7eb 50%, #f2f3f5 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.5s infinite linear;
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: 200% 0;
+  }
+  100% {
+    background-position: -200% 0;
+  }
+}
+
+.real-content {
+  opacity: 0;
+  transition: opacity 0.5s ease-in;
+}
+
+.real-content.fade-in {
+  opacity: 1;
+}
+
+.real-content.hidden {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  visibility: hidden;
+  height: 0;
+  overflow: hidden;
+}

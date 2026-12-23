@@ -1,0 +1,24 @@
+<view class="page bg-surface p-24" style="padding-bottom: calc(24rpx + var(--safe-area-bottom)); padding-top: calc(24rpx + var(--safe-area-top));">
+  <view class="card shadow rounded p-24 flex items-center">
+    <fade-image
+      custom-class="avatar"
+      src="{{profile.avatarUrl}}"
+      mode="aspectFill"
+      width="96rpx"
+      height="96rpx"
+    />
+    <view class="ml-16">
+      <view class="text-base text-bold">{{profile.nickname}}</view>
+      <view class="text-sm text-muted mt-8">{{profile.role}}</view>
+    </view>
+  </view>
+
+  <view class="card shadow rounded p-24 mt-24">
+    <block wx:for="{{actions}}" wx:key="title">
+      <view class="flex justify-between items-center mt-16 first-item" hover-class="btn-hover">
+        <view class="text-base">{{item.title}}</view>
+        <view class="text-primary text-sm">查看</view>
+      </view>
+    </block>
+  </view>
+</view>

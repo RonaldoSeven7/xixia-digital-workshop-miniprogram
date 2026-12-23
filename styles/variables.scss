@@ -1,0 +1,179 @@
+/**
+ * 设计系统变量定义 - 西夏文化数字工坊主题
+ * 
+ * 配色方案基于西夏文化特色：
+ * - 主色调：土黄、青绿、深褐（体现历史厚重感）
+ * - 辅助色：衍生色阶（保持视觉层次）
+ */
+
+/* ==================== 配色方案 ==================== */
+
+/* 主色调 */
+$color-primary: #D4A373;        /* 土黄 - 主色 */
+$color-secondary: #A7C4BC;     /* 青绿 - 辅助色 */
+$color-accent: #6B4F4F;         /* 深褐 - 强调色 */
+
+/* 主色调衍生色阶 */
+$color-primary-light: #E8C9A3;  /* 浅土黄 */
+$color-primary-lighter: #F5E6D3; /* 更浅土黄 */
+$color-primary-dark: #B8936A;   /* 深土黄 */
+$color-primary-darker: #9C7A4F; /* 更深土黄 */
+
+$color-secondary-light: #C4D9D2;  /* 浅青绿 */
+$color-secondary-lighter: #E0EDE9; /* 更浅青绿 */
+$color-secondary-dark: #8BAFA5;   /* 深青绿 */
+$color-secondary-darker: #6F9A8F; /* 更深青绿 */
+
+$color-accent-light: #8B6F6F;   /* 浅深褐 */
+$color-accent-lighter: #B89A9A; /* 更浅深褐 */
+$color-accent-dark: #4F3A3A;    /* 深深褐 */
+$color-accent-darker: #332626;  /* 更深深褐 */
+
+/* 中性色 */
+$color-white: #FFFFFF;
+$color-black: #000000;
+$color-gray-50: #FAFAFA;
+$color-gray-100: #F5F5F5;
+$color-gray-200: #EEEEEE;
+$color-gray-300: #E0E0E0;
+$color-gray-400: #BDBDBD;
+$color-gray-500: #9E9E9E;
+$color-gray-600: #757575;
+$color-gray-700: #616161;
+$color-gray-800: #424242;
+$color-gray-900: #212121;
+
+/* 功能色 */
+$color-success: #4CAF50;
+$color-success-light: #81C784;
+$color-success-dark: #388E3C;
+
+$color-warning: #FF9800;
+$color-warning-light: #FFB74D;
+$color-warning-dark: #F57C00;
+
+$color-error: #F44336;
+$color-error-light: #E57373;
+$color-error-dark: #D32F2F;
+
+$color-info: #2196F3;
+$color-info-light: #64B5F6;
+$color-info-dark: #1976D2;
+
+/* 背景色 */
+$bg-color-primary: $color-white;
+$bg-color-secondary: $color-gray-50;
+$bg-color-tertiary: $color-gray-100;
+$bg-color-overlay: rgba(0, 0, 0, 0.5);
+
+/* 文字颜色 */
+$text-color-primary: $color-gray-900;
+$text-color-secondary: $color-gray-700;
+$text-color-tertiary: $color-gray-500;
+$text-color-disabled: $color-gray-400;
+$text-color-inverse: $color-white;
+
+/* ==================== 字号系统 ==================== */
+
+/* 基础字号 */
+$font-size-base: 14px; /* 基准字号 */
+
+/* 标题层级（等比缩放） */
+$font-size-h1: 24px; /* 1.714倍 */
+$font-size-h2: 20px; /* 1.429倍 */
+$font-size-h3: 18px; /* 1.286倍 */
+$font-size-h4: 16px; /* 1.143倍 */
+$font-size-h5: 14px; /* 1倍（基准） */
+$font-size-h6: 12px; /* 0.857倍 */
+
+/* 辅助字号 */
+$font-size-xs: 10px;
+$font-size-sm: 12px;
+$font-size-md: 14px;
+$font-size-lg: 16px;
+$font-size-xl: 18px;
+$font-size-xxl: 20px;
+
+/* 行高规范 */
+$line-height-base: 1.5;
+$line-height-tight: 1.25;
+$line-height-loose: 1.75;
+
+/* 字重 */
+$font-weight-light: 300;
+$font-weight-normal: 400;
+$font-weight-medium: 500;
+$font-weight-semibold: 600;
+$font-weight-bold: 700;
+
+/* ==================== 间距系统 ==================== */
+
+/* 基于8px基准的间距变量 */
+$spacing-base: 8px;
+
+$spacing-xs: $spacing-base * 0.5;   /* 4px */
+$spacing-sm: $spacing-base * 1;     /* 8px */
+$spacing-md: $spacing-base * 2;     /* 16px */
+$spacing-lg: $spacing-base * 3;     /* 24px */
+$spacing-xl: $spacing-base * 4;     /* 32px */
+$spacing-xxl: $spacing-base * 6;    /* 48px */
+$spacing-xxxl: $spacing-base * 8;   /* 64px */
+
+/* rpx单位间距（适配小程序） */
+$spacing-rpx-xs: 8rpx;
+$spacing-rpx-sm: 16rpx;
+$spacing-rpx-md: 32rpx;
+$spacing-rpx-lg: 48rpx;
+$spacing-rpx-xl: 64rpx;
+$spacing-rpx-xxl: 96rpx;
+
+/* ==================== 圆角 ==================== */
+
+$border-radius-sm: 4px;
+$border-radius-md: 8px;
+$border-radius-lg: 12px;
+$border-radius-xl: 16px;
+$border-radius-round: 50%;
+$border-radius-rpx-sm: 8rpx;
+$border-radius-rpx-md: 16rpx;
+$border-radius-rpx-lg: 24rpx;
+
+/* ==================== 阴影 ==================== */
+
+$shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.05);
+$shadow-md: 0 4px 6px rgba(0, 0, 0, 0.1);
+$shadow-lg: 0 10px 15px rgba(0, 0, 0, 0.1);
+$shadow-xl: 0 20px 25px rgba(0, 0, 0, 0.15);
+
+/* ==================== 过渡动画 ==================== */
+
+$transition-fast: 0.15s;
+$transition-base: 0.3s;
+$transition-slow: 0.5s;
+
+$easing-ease-in-out: cubic-bezier(0.4, 0, 0.2, 1);
+$easing-ease-out: cubic-bezier(0, 0, 0.2, 1);
+$easing-ease-in: cubic-bezier(0.4, 0, 1, 1);
+
+/* ==================== Z-index层级 ==================== */
+
+$z-index-dropdown: 1000;
+$z-index-sticky: 1020;
+$z-index-fixed: 1030;
+$z-index-modal-backdrop: 1040;
+$z-index-modal: 1050;
+$z-index-popover: 1060;
+$z-index-tooltip: 1070;
+
+/* ==================== 布局 ==================== */
+
+$container-max-width: 1200px;
+$container-padding: $spacing-md;
+
+/* ==================== 断点（响应式） ==================== */
+
+$breakpoint-xs: 0;
+$breakpoint-sm: 576px;
+$breakpoint-md: 768px;
+$breakpoint-lg: 992px;
+$breakpoint-xl: 1200px;

@@ -1,0 +1,5 @@
+@mixin compatible-flex {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+}

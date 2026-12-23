@@ -1,0 +1,22 @@
+{
+  "name": "miniprogram-three-museum",
+  "version": "1.0.0",
+  "description": "3D Treasure Museum",
+  "main": "app.ts",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "mobx-miniprogram": "^4.13.2",
+    "mobx-miniprogram-bindings": "^1.2.1",
+    "three": "^0.137.0",
+    "three-platformize": "^1.0.0"
+  },
+  "devDependencies": {
+    "miniprogram-api-typings": "^2.12.0",
+    "typescript": "^4.0.0"
+  }
+}

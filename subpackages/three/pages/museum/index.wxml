@@ -1,0 +1,21 @@
+<view class="container">
+  <canvas
+    type="webgl"
+    id="webgl"
+    class="webgl-canvas"
+    bindtouchstart="onTouchStart"
+    bindtouchmove="onTouchMove"
+    bindtouchend="onTouchEnd"
+  ></canvas>
+  
+  <view wx:if="{{loading}}" class="loading-mask">
+    <view class="loading-content">
+      <view class="loading-text">加载珍宝中...</view>
+      <progress percent="{{progress}}" stroke-width="3" activeColor="#fff" backgroundColor="#333" />
+    </view>
+  </view>
+
+  <view class="controls">
+    <view class="control-btn" bindtap="resetCamera">重置视角</view>
+  </view>
+</view>
