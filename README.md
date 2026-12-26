@@ -2,7 +2,7 @@
 
 ## 项目简介
 
-基于微信小程序原生框架开发的企业级应用，采用TypeScript严格模式，遵循WXG前端架构规范。
+基于微信小程序原生框架开发的模块化应用，采用 TypeScript 严格模式，参考常见小程序分层架构规范组织代码。
 
 ## 技术栈
 
@@ -56,7 +56,7 @@
 │   ├── api.ts          # API类型
 │   └── store.ts        # Store类型
 └── utils/               # 工具函数库
-    ├── request.ts      # HTTP请求封装（企业级）
+    ├── request.ts      # HTTP请求封装（模块化）
     ├── storage.ts      # 本地存储封装
     ├── format.ts       # 格式化工具
     ├── validate.ts     # 验证工具
@@ -67,7 +67,7 @@
 
 ## 核心特性
 
-### 1. 企业级网络层封装
+### 1. 模块化网络层封装
 
 - ✅ 基于wx.request的Promise封装
 - ✅ 自动Token注入（从store获取）
@@ -233,3 +233,15 @@ export function getConfig(): AppConfig {
 ## 许可证
 
 企业内部项目，禁止外传。
+
+## 第三方 3D 依赖说明（Three.js）
+
+- 归集公开副本已剥离 `utils/three/` 目录下约 863 个第三方 Three.js 官方 `examples` 文件，避免将大体积第三方源码混入个人仓库。
+- 如需本地运行 3D 展馆子包，请自行安装 Three.js（或按项目小程序适配层 `utils/adapter/` 要求将所需模块放入 `utils/three/`）并在微信开发者工具中执行 **工具 → 构建 npm**。
+- `core/config.ts` 当前使用占位域名 `https://api.example.com`，需按实际后端地址替换。
+
+## 后续展望 / Future Work
+
+- 补充微信开发者工具模拟器脱敏运行截图（首页、列表、3D 展品预览页）。
+- 完善 `package.json` 中的自动化脚本与 Three.js 依赖安装说明。
+- 对接真实后端接口或提供完整本地 Mock 数据层。
